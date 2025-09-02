@@ -15,6 +15,7 @@
         <module>spring-playground</module>
         <module>java-cloud-playground</module>
         <module>java-core-playground</module>
+        <module>java-kafka-playground</module>
     </modules>
 
     <properties>
